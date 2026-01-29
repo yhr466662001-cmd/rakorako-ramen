@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+html, body { height: 100%; }
+
+body{
+  background: #F7D77A;
+  color: #141414;
+}
+
+::selection{
+  background: rgba(243,154,74,0.35);
+}
